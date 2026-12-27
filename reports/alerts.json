@@ -1,0 +1,178 @@
+{
+  "awake_eyeblink8": {
+    "minutes": 40.0,
+    "warning": 2,
+    "danger": 1,
+    "critical": 1,
+    "critical_per_hour": 1.5,
+    "old_rule_critical": 72,
+    "old_rule_critical_per_hour": 108.0,
+    "episodes": [
+      "video 2 @ 3s: Driver not visible",
+      "video 8 @ 115s: Eyes closed 1.0s",
+      "video 8 @ 117s: Recent microsleep, take a break",
+      "video 9 @ 100s: 3 long blinks in 60s"
+    ]
+  },
+  "strangers_rldd": {
+    "note": "tín hiệu 5 Hz; những người có file video nhỏ nhất được tải trước",
+    "alert": {
+      "sessions": 23,
+      "hours": 4.03,
+      "sessions_with_critical": 2,
+      "critical_per_hour": 1.5,
+      "old_rule_sessions_with_critical": 12,
+      "old_rule_critical_per_hour": 42.7,
+      "critical_by_person": {
+        "4": 0,
+        "5": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "20": 0,
+        "21": 0,
+        "23": 0,
+        "24": 0,
+        "27": 0,
+        "28": 0,
+        "29": 3,
+        "31": 0,
+        "32": 0,
+        "34": 0,
+        "35": 0,
+        "44": 3,
+        "45": 0,
+        "46": 0,
+        "51": 0
+      }
+    },
+    "drowsy": {
+      "sessions": 22,
+      "hours": 3.86,
+      "sessions_with_critical": 16,
+      "critical_per_hour": 27.2,
+      "old_rule_sessions_with_critical": 20,
+      "old_rule_critical_per_hour": 180.4,
+      "critical_by_person": {
+        "4": 0,
+        "5": 7,
+        "10": 0,
+        "11": 0,
+        "16": 1,
+        "17": 3,
+        "18": 20,
+        "20": 18,
+        "21": 2,
+        "23": 1,
+        "24": 3,
+        "27": 0,
+        "28": 2,
+        "29": 2,
+        "31": 21,
+        "32": 0,
+        "34": 1,
+        "35": 18,
+        "44": 2,
+        "45": 0,
+        "46": 3,
+        "51": 1
+      }
+    }
+  },
+  "own_videos": {
+    "note": "baseline lấy từ 3 video alert; nhãn là tên file (diễn)",
+    "alert_01": {
+      "seconds": 46,
+      "microsleeps": 0,
+      "blinks": 20,
+      "yawns": 0,
+      "critical": 0,
+      "danger": 0,
+      "warning": 0,
+      "eyes_closed_pct": 7.2
+    },
+    "alert_02": {
+      "seconds": 74,
+      "microsleeps": 0,
+      "blinks": 9,
+      "yawns": 0,
+      "critical": 0,
+      "danger": 0,
+      "warning": 0,
+      "eyes_closed_pct": 1.7
+    },
+    "alert_03": {
+      "seconds": 24,
+      "microsleeps": 0,
+      "blinks": 9,
+      "yawns": 0,
+      "critical": 0,
+      "danger": 0,
+      "warning": 0,
+      "eyes_closed_pct": 5.3
+    },
+    "drowsy_01": {
+      "seconds": 56,
+      "microsleeps": 0,
+      "blinks": 26,
+      "yawns": 0,
+      "critical": 0,
+      "danger": 0,
+      "warning": 0,
+      "eyes_closed_pct": 8.4
+    },
+    "drowsy_02": {
+      "seconds": 57,
+      "microsleeps": 0,
+      "blinks": 23,
+      "yawns": 0,
+      "critical": 0,
+      "danger": 0,
+      "warning": 0,
+      "eyes_closed_pct": 7.2
+    },
+    "drowsy_03": {
+      "seconds": 46,
+      "microsleeps": 2,
+      "blinks": 14,
+      "yawns": 0,
+      "critical": 2,
+      "danger": 2,
+      "warning": 0,
+      "eyes_closed_pct": 16.5
+    },
+    "microsleep_01": {
+      "seconds": 60,
+      "microsleeps": 4,
+      "blinks": 18,
+      "yawns": 1,
+      "critical": 3,
+      "danger": 3,
+      "warning": 1,
+      "eyes_closed_pct": 27.9
+    },
+    "microsleep_02": {
+      "seconds": 61,
+      "microsleeps": 5,
+      "blinks": 13,
+      "yawns": 3,
+      "critical": 5,
+      "danger": 5,
+      "warning": 0,
+      "eyes_closed_pct": 23.9
+    },
+    "microsleep_03": {
+      "seconds": 46,
+      "microsleeps": 4,
+      "blinks": 9,
+      "yawns": 0,
+      "critical": 3,
+      "danger": 2,
+      "warning": 0,
+      "eyes_closed_pct": 20.3
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "0": {
+    "people": 23,
+    "hours": 3.65,
+    "ge1s_per_hour": 1.9,
+    "ge2s_per_hour": 0.5,
+    "median_driver_ge1s_per_hour": 0.0,
+    "pct_drivers_any_ge2s": 4.3
+  },
+  "10": {
+    "people": 22,
+    "hours": 3.5,
+    "ge1s_per_hour": 38.0,
+    "ge2s_per_hour": 22.9,
+    "median_driver_ge1s_per_hour": 13.2,
+    "pct_drivers_any_ge2s": 45.5
+  }
+}

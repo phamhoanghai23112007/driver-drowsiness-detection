@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+
+# Video khuôn mặt và data bên thứ ba: không đưa lên repo
+data/*
+!data/README.md
+archive/
+
+# Không thuộc project này
+/s/
+
+# Calibration cá nhân
+*.profile.json
+me.json
+
+# Tự tải về khi chạy lần đầu
+models/face_landmarker.task
+
+# Ghi chú làm việc nội bộ
+PROJECT_PLAN.md

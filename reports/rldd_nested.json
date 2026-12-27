@@ -1,0 +1,32 @@
+{
+  "scheme": "self",
+  "chosen_per_fold": {
+    "1": "random_forest",
+    "2": "grad_boosting",
+    "3": "logistic",
+    "4": "grad_boosting",
+    "5": "grad_boosting"
+  },
+  "scores": {
+    "window_auc": [
+      0.752,
+      0.686,
+      0.809
+    ],
+    "window_f1": [
+      0.705,
+      0.651,
+      0.752
+    ],
+    "video_auc": [
+      0.836,
+      0.758,
+      0.905
+    ],
+    "video_acc": [
+      0.786,
+      0.716,
+      0.856
+    ]
+  }
+}

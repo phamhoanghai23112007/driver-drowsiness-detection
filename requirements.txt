@@ -1,0 +1,16 @@
+# Python 3.10+
+# --- Chạy demo ---
+numpy>=1.24
+opencv-python>=4.8
+mediapipe>=0.10.30
+pandas>=2.0
+onnxruntime>=1.17
+pygame>=2.5            # âm báo; thiếu thì chương trình vẫn chạy, chỉ không có tiếng
+
+# --- Train và chạy lại thí nghiệm ---
+scikit-learn>=1.4
+skl2onnx>=1.17
+torch>=2.1             # chỉ cho thí nghiệm LSTM
+matplotlib>=3.7
+remotezip>=0.12        # chỉ cho scripts/extract_rldd.py
+pytest>=7

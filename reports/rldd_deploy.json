@@ -1,0 +1,256 @@
+{
+  "n_people": 22,
+  "n_windows": 1528,
+  "perclos_alone": {
+    "window_auc": [
+      0.767,
+      0.678,
+      0.852
+    ],
+    "video_auc": [
+      0.82,
+      0.702,
+      0.926
+    ]
+  },
+  "train_own": {
+    "logistic": {
+      "window_auc": [
+        0.742,
+        0.646,
+        0.827
+      ],
+      "window_f1": [
+        0.661,
+        0.577,
+        0.734
+      ],
+      "video_auc": [
+        0.8,
+        0.688,
+        0.907
+      ],
+      "video_acc": [
+        0.659,
+        0.545,
+        0.773
+      ]
+    },
+    "random_forest": {
+      "window_auc": [
+        0.697,
+        0.594,
+        0.792
+      ],
+      "window_f1": [
+        0.649,
+        0.552,
+        0.732
+      ],
+      "video_auc": [
+        0.742,
+        0.63,
+        0.855
+      ],
+      "video_acc": [
+        0.682,
+        0.568,
+        0.795
+      ]
+    },
+    "grad_boosting": {
+      "window_auc": [
+        0.691,
+        0.59,
+        0.78
+      ],
+      "window_f1": [
+        0.637,
+        0.555,
+        0.706
+      ],
+      "video_auc": [
+        0.752,
+        0.661,
+        0.857
+      ],
+      "video_acc": [
+        0.705,
+        0.614,
+        0.795
+      ]
+    }
+  },
+  "train_public": {
+    "logistic": {
+      "window_auc": [
+        0.318,
+        0.232,
+        0.404
+      ],
+      "window_f1": [
+        0.395,
+        0.358,
+        0.435
+      ],
+      "video_auc": [
+        0.339,
+        0.221,
+        0.448
+      ],
+      "video_acc": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "random_forest": {
+      "window_auc": [
+        0.717,
+        0.656,
+        0.784
+      ],
+      "window_f1": [
+        0.543,
+        0.448,
+        0.636
+      ],
+      "video_auc": [
+        0.756,
+        0.69,
+        0.839
+      ],
+      "video_acc": [
+        0.636,
+        0.545,
+        0.75
+      ]
+    },
+    "grad_boosting": {
+      "window_auc": [
+        0.742,
+        0.678,
+        0.805
+      ],
+      "window_f1": [
+        0.544,
+        0.458,
+        0.618
+      ],
+      "video_auc": [
+        0.8,
+        0.715,
+        0.886
+      ],
+      "video_acc": [
+        0.568,
+        0.5,
+        0.659
+      ]
+    }
+  },
+  "feature_shift": {
+    "perclos": {
+      "own_alert": 1.84,
+      "own_drowsy": 10.09,
+      "public_alert": 0.07,
+      "public_drowsy": 0.02
+    },
+    "droop_frac": {
+      "own_alert": 4.82,
+      "own_drowsy": 17.0,
+      "public_alert": 2.31,
+      "public_drowsy": 7.03
+    },
+    "closure_rate": {
+      "own_alert": 7.05,
+      "own_drowsy": 12.01,
+      "public_alert": 1.45,
+      "public_drowsy": 1.06
+    },
+    "closure_max_sec": {
+      "own_alert": 0.38,
+      "own_drowsy": 3.64,
+      "public_alert": 0.11,
+      "public_drowsy": 0.48
+    },
+    "yawn_frac": {
+      "own_alert": 0.04,
+      "own_drowsy": 0.53,
+      "public_alert": 0.03,
+      "public_drowsy": 0.42
+    },
+    "mar_max": {
+      "own_alert": 0.14,
+      "own_drowsy": 0.28,
+      "public_alert": 0.16,
+      "public_drowsy": 0.26
+    }
+  },
+  "nested": {
+    "scheme": "self",
+    "chosen_per_fold": {
+      "4": "logistic",
+      "5": "random_forest",
+      "10": "random_forest",
+      "11": "logistic",
+      "16": "random_forest",
+      "17": "random_forest",
+      "18": "logistic",
+      "20": "logistic",
+      "21": "random_forest",
+      "23": "random_forest",
+      "24": "logistic",
+      "27": "random_forest",
+      "28": "logistic",
+      "29": "logistic",
+      "31": "logistic",
+      "32": "logistic",
+      "34": "logistic",
+      "35": "logistic",
+      "44": "random_forest",
+      "45": "logistic",
+      "46": "random_forest",
+      "51": "logistic"
+    },
+    "scores": {
+      "window_auc": [
+        0.727,
+        0.617,
+        0.825
+      ],
+      "window_f1": [
+        0.652,
+        0.562,
+        0.729
+      ],
+      "video_auc": [
+        0.762,
+        0.651,
+        0.872
+      ],
+      "video_acc": [
+        0.682,
+        0.568,
+        0.795
+      ]
+    }
+  },
+  "nested_minus_perclos_window_auc": [
+    -0.04,
+    -0.097,
+    0.017
+  ],
+  "perclos_alone_public_features": {
+    "window_auc": [
+      0.466,
+      0.425,
+      0.495
+    ],
+    "video_auc": [
+      0.411,
+      0.311,
+      0.51
+    ]
+  }
+}

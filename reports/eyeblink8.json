@@ -1,0 +1,144 @@
+{
+  "minutes": 40.0,
+  "n_videos": 8,
+  "n_blinks": 408,
+  "blink_events": {
+    "old_fixed_0.20": {
+      "precision": 0.742,
+      "recall": 0.909,
+      "f1": 0.817,
+      "tp": 371,
+      "fp": 129,
+      "fn": 37
+    },
+    "calibrated_leave_one_video_out": {
+      "precision": 0.917,
+      "recall": 0.895,
+      "f1": 0.906,
+      "tp": 365,
+      "fp": 33,
+      "fn": 43
+    },
+    "config_thresholds": [
+      0.55,
+      0.63
+    ],
+    "picks": {
+      "1": [
+        0.55,
+        0.59
+      ],
+      "10": [
+        0.55,
+        0.63
+      ],
+      "11": [
+        0.6,
+        0.68
+      ],
+      "2": [
+        0.6,
+        0.68
+      ],
+      "3": [
+        0.45,
+        0.57
+      ],
+      "4": [
+        0.55,
+        0.59
+      ],
+      "8": [
+        0.6,
+        0.68
+      ],
+      "9": [
+        0.55,
+        0.63
+      ]
+    }
+  },
+  "fully_closed_frames": {
+    "n_closed": 1799,
+    "old_fixed_0.20": {
+      "precision": 0.266,
+      "recall": 0.997,
+      "f1": 0.42,
+      "tp": 1793,
+      "fp": 4937,
+      "fn": 6
+    },
+    "calibrated_leave_one_video_out": {
+      "precision": 0.835,
+      "recall": 0.85,
+      "f1": 0.843,
+      "tp": 1530,
+      "fp": 303,
+      "fn": 269
+    },
+    "config_threshold": 0.4,
+    "picks": {
+      "1": 0.4,
+      "10": 0.4,
+      "11": 0.4,
+      "2": 0.4,
+      "3": 0.4,
+      "4": 0.4,
+      "8": 0.4,
+      "9": 0.4
+    }
+  },
+  "closures_ge_1s_while_awake": {
+    "annotated": 3,
+    "old_fixed_0.20": {
+      "detected": 41,
+      "match_annotated_ge1s": 1
+    },
+    "new_config": {
+      "detected": 1,
+      "match_annotated_ge1s": 0
+    }
+  },
+  "per_video": {
+    "1": {
+      "baseline_ear": 0.272,
+      "old_f1": 0.707,
+      "new_f1": 0.8
+    },
+    "10": {
+      "baseline_ear": 0.224,
+      "old_f1": 0.702,
+      "new_f1": 0.958
+    },
+    "11": {
+      "baseline_ear": 0.224,
+      "old_f1": 0.712,
+      "new_f1": 0.907
+    },
+    "2": {
+      "baseline_ear": 0.273,
+      "old_f1": 0.923,
+      "new_f1": 0.955
+    },
+    "3": {
+      "baseline_ear": 0.31,
+      "old_f1": 0.891,
+      "new_f1": 0.825
+    },
+    "4": {
+      "baseline_ear": 0.263,
+      "old_f1": 0.909,
+      "new_f1": 0.881
+    },
+    "8": {
+      "baseline_ear": 0.248,
+      "old_f1": 0.761,
+      "new_f1": 0.903
+    },
+    "9": {
+      "baseline_ear": 0.249,
+      "old_f1": 0.943,
+      "new_f1": 0.941
+    }
+  }
+}
